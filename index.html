@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_e797b559da28a629012fae88015bd43c {
+                #map_bb91027b666641d5bdb6b70148b19b30 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -65,23 +65,23 @@
     
 <div style='position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9999;background:rgba(2,24,43,.85);
   color:white;padding:8px 18px;border-radius:8px;font-family:Arial;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.5)'>
-  <div style='font-size:17px;font-weight:bold'>Sebaran Situs Kapal Karam di Teluk Saleh</div><div style='font-size:12px;opacity:.8'>Kabupaten Sumbawa & Dompu, Nusa Tenggara Barat</div></div>
+  <div style='font-size:17px;font-weight:bold'>Sebaran Situs Kapal Karam & Tinggalan Masa Pendudukan Jepang</div><div style='font-size:12px;opacity:.8'>Pesisir Teluk Saleh, Sumbawa, Nusa Tenggara Barat</div></div>
 <div style='position:fixed;bottom:30px;right:12px;z-index:9999;background:rgba(2,24,43,.85);color:white;padding:10px 14px;
   border-radius:8px;font:12px Arial;line-height:1.7'>
-  <b>Situs Kapal Karam</b> (n = 7)<div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#F4A261;border:1.5px solid white;margin-right:6px'></span>Kapal kayu tradisional</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#E63946;border:1.5px solid white;margin-right:6px'></span>Kapal besi/baja</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#9B5DE5;border:1.5px solid white;margin-right:6px'></span>Kapal perang</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#ADB5BD;border:1.5px solid white;margin-right:6px'></span>Belum teridentifikasi</div>
+  <b>Jenis Situs</b> (n = 7)<div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#E63946;border:1.5px solid white;margin-right:6px'></span>⚓ Kapal karam</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#F4A261;border:1.5px solid white;margin-right:6px'></span>◣ Gua / lubang Jepang</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#00BBF9;border:1.5px solid white;margin-right:6px'></span>▬ Dermaga</div><div><span style='display:inline-block;width:12px;height:12px;border-radius:50%;background:#90BE6D;border:1.5px solid white;margin-right:6px'></span>◎ Sumur</div>
   <div style='margin-top:4px'><i style='color:#CAF0F8'>〰 Nama</i> &nbsp;Teluk pesisir</div>
-  <div style='font-size:10px;opacity:.6;margin-top:4px'>Sumber data: [isi sumber survei Anda] | Citra: Esri World Imagery</div></div>
+  <div style='font-size:10px;opacity:.6;margin-top:4px'>Sumber data: Survei lapangan, Desember 2026 | Citra: Esri World Imagery</div></div>
     
-            <div class="folium-map" id="map_e797b559da28a629012fae88015bd43c" ></div>
+            <div class="folium-map" id="map_bb91027b666641d5bdb6b70148b19b30" ></div>
         
 </body>
 <script>
     
     
-            var map_e797b559da28a629012fae88015bd43c = L.map(
-                "map_e797b559da28a629012fae88015bd43c",
+            var map_bb91027b666641d5bdb6b70148b19b30 = L.map(
+                "map_bb91027b666641d5bdb6b70148b19b30",
                 {
-                    center: [-8.475, 117.905],
+                    center: [-8.4294695, 117.5074545],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 10,
@@ -91,13 +91,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_e797b559da28a629012fae88015bd43c);
+            L.control.scale().addTo(map_bb91027b666641d5bdb6b70148b19b30);
 
             
 
         
     
-            var tile_layer_805cb2b82824eb4fd947a58b06955989 = L.tileLayer(
+            var tile_layer_fc2263a2d30f9de71e6346b8686aef94 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -114,10 +114,10 @@
             );
         
     
-            tile_layer_805cb2b82824eb4fd947a58b06955989.addTo(map_e797b559da28a629012fae88015bd43c);
+            tile_layer_fc2263a2d30f9de71e6346b8686aef94.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var tile_layer_6878f9deee51b11b5c61976c8a42355a = L.tileLayer(
+            var tile_layer_3a1b8722a13d92e30619e84f21af46fc = L.tileLayer(
                 "https://mt1.google.com/vt/lyrs=y\u0026x={x}\u0026y={y}\u0026z={z}",
                 {
   "minZoom": 0,
@@ -134,10 +134,10 @@
             );
         
     
-            tile_layer_6878f9deee51b11b5c61976c8a42355a.addTo(map_e797b559da28a629012fae88015bd43c);
+            tile_layer_3a1b8722a13d92e30619e84f21af46fc.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var tile_layer_07c5fc6b24e0d201d9a0929f7cfa4933 = L.tileLayer(
+            var tile_layer_1e7889b8869071ea902ec6f374220068 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -154,10 +154,10 @@
             );
         
     
-            tile_layer_07c5fc6b24e0d201d9a0929f7cfa4933.addTo(map_e797b559da28a629012fae88015bd43c);
+            tile_layer_1e7889b8869071ea902ec6f374220068.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var tile_layer_8563a915fffb8ff53b3f061b930e52ce = L.tileLayer(
+            var tile_layer_561921c441d60761b78648e1558f3e98 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -174,10 +174,10 @@
             );
         
     
-            tile_layer_8563a915fffb8ff53b3f061b930e52ce.addTo(map_e797b559da28a629012fae88015bd43c);
+            tile_layer_561921c441d60761b78648e1558f3e98.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var tile_layer_287118e2224604a9335e218467d2c7e6 = L.tileLayer(
+            var tile_layer_e3d5b8fef17ed698d15efc16b6b613e9 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -194,191 +194,50 @@
             );
         
     
-            tile_layer_287118e2224604a9335e218467d2c7e6.addTo(map_e797b559da28a629012fae88015bd43c);
+            tile_layer_e3d5b8fef17ed698d15efc16b6b613e9.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var feature_group_bbbd32d67a1b1e29b9577e24f142a050 = L.featureGroup(
+            var feature_group_9cac4a99b5969e29faa8210196633b8f = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_1b70f6e58d2a3b4f414b41df87181317 = L.marker(
-                [-8.56, 117.78],
+            var marker_76ef6d078cd4377a5a516279f133e7fa = L.marker(
+                [-8.450917, 117.560988],
                 {
 }
-            ).addTo(feature_group_bbbd32d67a1b1e29b9577e24f142a050);
+            ).addTo(feature_group_9cac4a99b5969e29faa8210196633b8f);
         
     
-            var div_icon_9230341daab0ebc3a8e6f06c5bb948ce = L.divIcon({
-  "html": "\u003cdiv style=\u0027font:italic bold 12px Georgia;color:#CAF0F8;white-space:nowrap;\n                text-shadow:0 0 3px #023E8A,0 0 6px #023E8A;transform:translate(-50%,-50%)\u0027\u003e\u3030 Teluk Contoh A\u003c/div\u003e",
-  "className": "empty",
-});
-        
-    
-        var popup_e871901d1e4cf098b6225ace36fbb993 = L.popup({
-  "maxWidth": 320,
-});
-
-        
-            
-                var html_0dc3e5a80e62fcad635f69ad388f6ea9 = $(`<div id="html_0dc3e5a80e62fcad635f69ad388f6ea9" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#0077B6;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>TELUK PESISIR</span><br><b style='font-size:14px'>Teluk Contoh A</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.56000, 117.78000</b></td></tr></table></div></div>`)[0];
-                popup_e871901d1e4cf098b6225ace36fbb993.setContent(html_0dc3e5a80e62fcad635f69ad388f6ea9);
-            
-        
-
-        marker_1b70f6e58d2a3b4f414b41df87181317.bindPopup(popup_e871901d1e4cf098b6225ace36fbb993)
-        ;
-
-        
-    
-    
-                marker_1b70f6e58d2a3b4f414b41df87181317.setIcon(div_icon_9230341daab0ebc3a8e6f06c5bb948ce);
-            
-    
-            var marker_4ab685e662ebb063e86e558417f1ced7 = L.marker(
-                [-8.62, 118.0],
-                {
-}
-            ).addTo(feature_group_bbbd32d67a1b1e29b9577e24f142a050);
-        
-    
-            var div_icon_54be20f70a8268e4f27e95ad5cebb3c7 = L.divIcon({
-  "html": "\u003cdiv style=\u0027font:italic bold 12px Georgia;color:#CAF0F8;white-space:nowrap;\n                text-shadow:0 0 3px #023E8A,0 0 6px #023E8A;transform:translate(-50%,-50%)\u0027\u003e\u3030 Teluk Contoh B\u003c/div\u003e",
-  "className": "empty",
-});
-        
-    
-        var popup_d2dd45388b74d58b2b57ad1a3be6cb7a = L.popup({
-  "maxWidth": 320,
-});
-
-        
-            
-                var html_309a45c767a9a8c975a7be8734acf66d = $(`<div id="html_309a45c767a9a8c975a7be8734acf66d" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#0077B6;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>TELUK PESISIR</span><br><b style='font-size:14px'>Teluk Contoh B</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.62000, 118.00000</b></td></tr></table></div></div>`)[0];
-                popup_d2dd45388b74d58b2b57ad1a3be6cb7a.setContent(html_309a45c767a9a8c975a7be8734acf66d);
-            
-        
-
-        marker_4ab685e662ebb063e86e558417f1ced7.bindPopup(popup_d2dd45388b74d58b2b57ad1a3be6cb7a)
-        ;
-
-        
-    
-    
-                marker_4ab685e662ebb063e86e558417f1ced7.setIcon(div_icon_54be20f70a8268e4f27e95ad5cebb3c7);
-            
-    
-            var marker_8c210690b29ee4332c4526b176efff65 = L.marker(
-                [-8.42, 118.17],
-                {
-}
-            ).addTo(feature_group_bbbd32d67a1b1e29b9577e24f142a050);
-        
-    
-            var div_icon_ef40c7323cfc20ea672bd1a483b90233 = L.divIcon({
-  "html": "\u003cdiv style=\u0027font:italic bold 12px Georgia;color:#CAF0F8;white-space:nowrap;\n                text-shadow:0 0 3px #023E8A,0 0 6px #023E8A;transform:translate(-50%,-50%)\u0027\u003e\u3030 Teluk Contoh C\u003c/div\u003e",
-  "className": "empty",
-});
-        
-    
-        var popup_f1bacc6b7943d4ceffd1610115d0e5c9 = L.popup({
-  "maxWidth": 320,
-});
-
-        
-            
-                var html_d3fad549b44c91fd5986ee4d9889d619 = $(`<div id="html_d3fad549b44c91fd5986ee4d9889d619" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#0077B6;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>TELUK PESISIR</span><br><b style='font-size:14px'>Teluk Contoh C</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.42000, 118.17000</b></td></tr></table></div></div>`)[0];
-                popup_f1bacc6b7943d4ceffd1610115d0e5c9.setContent(html_d3fad549b44c91fd5986ee4d9889d619);
-            
-        
-
-        marker_8c210690b29ee4332c4526b176efff65.bindPopup(popup_f1bacc6b7943d4ceffd1610115d0e5c9)
-        ;
-
-        
-    
-    
-                marker_8c210690b29ee4332c4526b176efff65.setIcon(div_icon_ef40c7323cfc20ea672bd1a483b90233);
-            
-    
-            var marker_6818cac1421291733650abe5f9e53bb7 = L.marker(
-                [-8.33, 117.86],
-                {
-}
-            ).addTo(feature_group_bbbd32d67a1b1e29b9577e24f142a050);
-        
-    
-            var div_icon_8ad5739d4d1ced349c185c748ea20de8 = L.divIcon({
-  "html": "\u003cdiv style=\u0027font:italic bold 12px Georgia;color:#CAF0F8;white-space:nowrap;\n                text-shadow:0 0 3px #023E8A,0 0 6px #023E8A;transform:translate(-50%,-50%)\u0027\u003e\u3030 Teluk Contoh D\u003c/div\u003e",
-  "className": "empty",
-});
-        
-    
-        var popup_54c609b1df1aad5d59b2b182ff59deaf = L.popup({
-  "maxWidth": 320,
-});
-
-        
-            
-                var html_b2ac20736b7808e30a105c292bb73b64 = $(`<div id="html_b2ac20736b7808e30a105c292bb73b64" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#0077B6;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>TELUK PESISIR</span><br><b style='font-size:14px'>Teluk Contoh D</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.33000, 117.86000</b></td></tr></table></div></div>`)[0];
-                popup_54c609b1df1aad5d59b2b182ff59deaf.setContent(html_b2ac20736b7808e30a105c292bb73b64);
-            
-        
-
-        marker_6818cac1421291733650abe5f9e53bb7.bindPopup(popup_54c609b1df1aad5d59b2b182ff59deaf)
-        ;
-
-        
-    
-    
-                marker_6818cac1421291733650abe5f9e53bb7.setIcon(div_icon_8ad5739d4d1ced349c185c748ea20de8);
-            
-    
-            feature_group_bbbd32d67a1b1e29b9577e24f142a050.addTo(map_e797b559da28a629012fae88015bd43c);
-        
-    
-            var feature_group_007fa72aa259528ded11f09e9d58e3d7 = L.featureGroup(
-                {
-}
-            );
-        
-    
-            var marker_b8b2bdd575b782f2da63be2397a63b6e = L.marker(
-                [-8.5, 118.08],
-                {
-}
-            ).addTo(feature_group_007fa72aa259528ded11f09e9d58e3d7);
-        
-    
-            var div_icon_a6093ea4562ebf047e399cc95cbe5750 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#ADB5BD;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_b186f8c19c4efcce641f1a66f884c52c = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#00BBF9;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u25ac\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_59cdc61dfa1b5f5b2457042dced3148a = L.popup({
+        var popup_afd68cbe334c333814faa3c34d405048 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_4508777472a59bcddf20a29ce290c052 = $(`<div id="html_4508777472a59bcddf20a29ce290c052" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#ADB5BD;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-06</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Belum teridentifikasi</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>-</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>15</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.50000, 118.08000</b></td></tr></table></div></div>`)[0];
-                popup_59cdc61dfa1b5f5b2457042dced3148a.setContent(html_4508777472a59bcddf20a29ce290c052);
+                var html_9dc3f08a525e58b0dbe391e4b11d2430 = $(`<div id="html_9dc3f08a525e58b0dbe391e4b11d2430" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#00BBF9;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>DERMAGA</span><br><b style='font-size:14px'>Dermaga Jepang Pranjak</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Dermaga</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.45092, 117.56099</b></td></tr></table></div></div>`)[0];
+                popup_afd68cbe334c333814faa3c34d405048.setContent(html_9dc3f08a525e58b0dbe391e4b11d2430);
             
         
 
-        marker_b8b2bdd575b782f2da63be2397a63b6e.bindPopup(popup_59cdc61dfa1b5f5b2457042dced3148a)
+        marker_76ef6d078cd4377a5a516279f133e7fa.bindPopup(popup_afd68cbe334c333814faa3c34d405048)
         ;
 
         
     
     
-            marker_b8b2bdd575b782f2da63be2397a63b6e.bindTooltip(
+            marker_76ef6d078cd4377a5a516279f133e7fa.bindTooltip(
                 `<div>
-                     Situs KK-06
+                     Dermaga Jepang Pranjak
                  </div>`,
                 {
   "sticky": true,
@@ -386,53 +245,53 @@
             );
         
     
-                marker_b8b2bdd575b782f2da63be2397a63b6e.setIcon(div_icon_a6093ea4562ebf047e399cc95cbe5750);
+                marker_76ef6d078cd4377a5a516279f133e7fa.setIcon(div_icon_b186f8c19c4efcce641f1a66f884c52c);
             
     
-            feature_group_007fa72aa259528ded11f09e9d58e3d7.addTo(map_e797b559da28a629012fae88015bd43c);
+            feature_group_9cac4a99b5969e29faa8210196633b8f.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var feature_group_242f1a171a5901d224736cf74acdf3b0 = L.featureGroup(
+            var feature_group_046c6611a2390e037de1b533f5177a05 = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_cdca3259c6c66e48e734d687f7d4a527 = L.marker(
-                [-8.405, 117.76],
+            var marker_a7f9610446f25635f4da04c0ca134b5b = L.marker(
+                [-8.415798, 117.47505],
                 {
 }
-            ).addTo(feature_group_242f1a171a5901d224736cf74acdf3b0);
+            ).addTo(feature_group_046c6611a2390e037de1b533f5177a05);
         
     
-            var div_icon_3dfa67ebc98855f7b4bfbfd40209ae86 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#E63946;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_dcbb9684c571f0a008a8bf9efe7954c5 = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u25e3\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_7454db42044e5ec3305be6b251b30588 = L.popup({
+        var popup_7eab892553e2b22a439628eca2aecef6 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_5c54a28fa40130566892f6fee67c2835 = $(`<div id="html_5c54a28fa40130566892f6fee67c2835" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#E63946;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-02</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal besi/baja</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Kolonial</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>25</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.40500, 117.76000</b></td></tr></table></div></div>`)[0];
-                popup_7454db42044e5ec3305be6b251b30588.setContent(html_5c54a28fa40130566892f6fee67c2835);
+                var html_81fc7d08482aa2d6cd97852c05ade2cd = $(`<div id="html_81fc7d08482aa2d6cd97852c05ade2cd" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>GUA / LUBANG JEPANG</span><br><b style='font-size:14px'>Gua Jepang (Indikasi)</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Gua / lubang Jepang</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.41580, 117.47505</b></td></tr></table></div></div>`)[0];
+                popup_7eab892553e2b22a439628eca2aecef6.setContent(html_81fc7d08482aa2d6cd97852c05ade2cd);
             
         
 
-        marker_cdca3259c6c66e48e734d687f7d4a527.bindPopup(popup_7454db42044e5ec3305be6b251b30588)
+        marker_a7f9610446f25635f4da04c0ca134b5b.bindPopup(popup_7eab892553e2b22a439628eca2aecef6)
         ;
 
         
     
     
-            marker_cdca3259c6c66e48e734d687f7d4a527.bindTooltip(
+            marker_a7f9610446f25635f4da04c0ca134b5b.bindTooltip(
                 `<div>
-                     Situs KK-02
+                     Gua Jepang (Indikasi)
                  </div>`,
                 {
   "sticky": true,
@@ -440,44 +299,44 @@
             );
         
     
-                marker_cdca3259c6c66e48e734d687f7d4a527.setIcon(div_icon_3dfa67ebc98855f7b4bfbfd40209ae86);
+                marker_a7f9610446f25635f4da04c0ca134b5b.setIcon(div_icon_dcbb9684c571f0a008a8bf9efe7954c5);
             
     
-            var marker_f9e64a60870107b79789dfe43cf1e21a = L.marker(
-                [-8.395, 117.99],
+            var marker_ffeac120b11c51a91aae260c8ed538dc = L.marker(
+                [-8.415751, 117.474976],
                 {
 }
-            ).addTo(feature_group_242f1a171a5901d224736cf74acdf3b0);
+            ).addTo(feature_group_046c6611a2390e037de1b533f5177a05);
         
     
-            var div_icon_64b39346270e9c29e1c96bf3abe7d5e2 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#E63946;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_a294614b8b22e3b2f492748ffe08b7f2 = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u25e3\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_f6ee16fc812bcf597021a5b6c5f40cf3 = L.popup({
+        var popup_211ded42969e3da7caf957fad5d29d88 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_0f7b209475ed0dcdd17615cf941ecc24 = $(`<div id="html_0f7b209475ed0dcdd17615cf941ecc24" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#E63946;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-05</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal besi/baja</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Abad ke-20</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>30</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.39500, 117.99000</b></td></tr></table></div></div>`)[0];
-                popup_f6ee16fc812bcf597021a5b6c5f40cf3.setContent(html_0f7b209475ed0dcdd17615cf941ecc24);
+                var html_eab6c3d820d96585a8a921886bb9f83c = $(`<div id="html_eab6c3d820d96585a8a921886bb9f83c" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>GUA / LUBANG JEPANG</span><br><b style='font-size:14px'>Pintu Gua Jepang (Indikasi)</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Gua / lubang Jepang</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.41575, 117.47498</b></td></tr></table></div></div>`)[0];
+                popup_211ded42969e3da7caf957fad5d29d88.setContent(html_eab6c3d820d96585a8a921886bb9f83c);
             
         
 
-        marker_f9e64a60870107b79789dfe43cf1e21a.bindPopup(popup_f6ee16fc812bcf597021a5b6c5f40cf3)
+        marker_ffeac120b11c51a91aae260c8ed538dc.bindPopup(popup_211ded42969e3da7caf957fad5d29d88)
         ;
 
         
     
     
-            marker_f9e64a60870107b79789dfe43cf1e21a.bindTooltip(
+            marker_ffeac120b11c51a91aae260c8ed538dc.bindTooltip(
                 `<div>
-                     Situs KK-05
+                     Pintu Gua Jepang (Indikasi)
                  </div>`,
                 {
   "sticky": true,
@@ -485,53 +344,44 @@
             );
         
     
-                marker_f9e64a60870107b79789dfe43cf1e21a.setIcon(div_icon_64b39346270e9c29e1c96bf3abe7d5e2);
+                marker_ffeac120b11c51a91aae260c8ed538dc.setIcon(div_icon_a294614b8b22e3b2f492748ffe08b7f2);
             
     
-            feature_group_242f1a171a5901d224736cf74acdf3b0.addTo(map_e797b559da28a629012fae88015bd43c);
-        
-    
-            var feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd = L.featureGroup(
+            var marker_7633e0bf55552a332cf25d4322b316ef = L.marker(
+                [-8.442068, 117.565136],
                 {
 }
-            );
+            ).addTo(feature_group_046c6611a2390e037de1b533f5177a05);
         
     
-            var marker_5b278d8f66e6623e75a4463bce50833a = L.marker(
-                [-8.33, 117.64],
-                {
-}
-            ).addTo(feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd);
-        
-    
-            var div_icon_e5bfb98ee2309d79a4cb8351e90c48b2 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_daf0cc315c653fa3eb0cd83cb8f6dd74 = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u25e3\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_92bc9284ac5bc85f396f5e3f11a4713c = L.popup({
+        var popup_a417b0763bd419a1cb2d32f2e840d7ca = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_d3b8ab27871f4509c5c6a5385f441332 = $(`<div id="html_d3b8ab27871f4509c5c6a5385f441332" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-01</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal kayu tradisional</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Abad ke-19</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>12</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.33000, 117.64000</b></td></tr></table></div></div>`)[0];
-                popup_92bc9284ac5bc85f396f5e3f11a4713c.setContent(html_d3b8ab27871f4509c5c6a5385f441332);
+                var html_c4d1fa11e72bca7510a614129381438c = $(`<div id="html_c4d1fa11e72bca7510a614129381438c" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>GUA / LUBANG JEPANG</span><br><b style='font-size:14px'>Lubang Jepang 2</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Gua / lubang Jepang</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.44207, 117.56514</b></td></tr></table></div></div>`)[0];
+                popup_a417b0763bd419a1cb2d32f2e840d7ca.setContent(html_c4d1fa11e72bca7510a614129381438c);
             
         
 
-        marker_5b278d8f66e6623e75a4463bce50833a.bindPopup(popup_92bc9284ac5bc85f396f5e3f11a4713c)
+        marker_7633e0bf55552a332cf25d4322b316ef.bindPopup(popup_a417b0763bd419a1cb2d32f2e840d7ca)
         ;
 
         
     
     
-            marker_5b278d8f66e6623e75a4463bce50833a.bindTooltip(
+            marker_7633e0bf55552a332cf25d4322b316ef.bindTooltip(
                 `<div>
-                     Situs KK-01
+                     Lubang Jepang 2
                  </div>`,
                 {
   "sticky": true,
@@ -539,44 +389,53 @@
             );
         
     
-                marker_5b278d8f66e6623e75a4463bce50833a.setIcon(div_icon_e5bfb98ee2309d79a4cb8351e90c48b2);
+                marker_7633e0bf55552a332cf25d4322b316ef.setIcon(div_icon_daf0cc315c653fa3eb0cd83cb8f6dd74);
             
     
-            var marker_114b5006bee54e7d50b92ab6c52728c9 = L.marker(
-                [-8.47, 117.84],
-                {
-}
-            ).addTo(feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd);
+            feature_group_046c6611a2390e037de1b533f5177a05.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var div_icon_36ac4585c3dfab6bfd3043997604d517 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var feature_group_a10295db4623dccc1e7d5dfc8548a644 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_c1f41f993e3e529136f2ef01e13de13d = L.marker(
+                [-8.408022, 117.449773],
+                {
+}
+            ).addTo(feature_group_a10295db4623dccc1e7d5dfc8548a644);
+        
+    
+            var div_icon_30134b1c24829f0e5a5a600574ea897d = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#E63946;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u2693\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_af538d323ad7672b73e4f6811e46d583 = L.popup({
+        var popup_054b29f127be6234c14d38b09f9d976e = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_27835d9ee799f92a6c1aa9159d85a56d = $(`<div id="html_27835d9ee799f92a6c1aa9159d85a56d" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-03</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal kayu tradisional</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Abad ke-18</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>8</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.47000, 117.84000</b></td></tr></table></div></div>`)[0];
-                popup_af538d323ad7672b73e4f6811e46d583.setContent(html_27835d9ee799f92a6c1aa9159d85a56d);
+                var html_80acf4c971ec6010c84dc22cd76b64cf = $(`<div id="html_80acf4c971ec6010c84dc22cd76b64cf" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#E63946;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>KAPAL KARAM</span><br><b style='font-size:14px'>Ai Loang Shipwreck</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal karam</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.40802, 117.44977</b></td></tr></table></div></div>`)[0];
+                popup_054b29f127be6234c14d38b09f9d976e.setContent(html_80acf4c971ec6010c84dc22cd76b64cf);
             
         
 
-        marker_114b5006bee54e7d50b92ab6c52728c9.bindPopup(popup_af538d323ad7672b73e4f6811e46d583)
+        marker_c1f41f993e3e529136f2ef01e13de13d.bindPopup(popup_054b29f127be6234c14d38b09f9d976e)
         ;
 
         
     
     
-            marker_114b5006bee54e7d50b92ab6c52728c9.bindTooltip(
+            marker_c1f41f993e3e529136f2ef01e13de13d.bindTooltip(
                 `<div>
-                     Situs KK-03
+                     Ai Loang Shipwreck
                  </div>`,
                 {
   "sticky": true,
@@ -584,44 +443,44 @@
             );
         
     
-                marker_114b5006bee54e7d50b92ab6c52728c9.setIcon(div_icon_36ac4585c3dfab6bfd3043997604d517);
+                marker_c1f41f993e3e529136f2ef01e13de13d.setIcon(div_icon_30134b1c24829f0e5a5a600574ea897d);
             
     
-            var marker_3f4ac20f62bbf50020fca1a291c2bd8f = L.marker(
-                [-8.45, 117.89],
+            var marker_be1b2d792e252633ddcda8cc51dc5e07 = L.marker(
+                [-8.449516, 117.561318],
                 {
 }
-            ).addTo(feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd);
+            ).addTo(feature_group_a10295db4623dccc1e7d5dfc8548a644);
         
     
-            var div_icon_fe8c872e6b5d10b29e796225e9df1758 = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#F4A261;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_5f3ab76b64747bd59e758378c03e37ad = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#E63946;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u2693\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_43e12e392e91684a7803658620d4026c = L.popup({
+        var popup_b7b4340963df5496964f169ff9bc714f = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_03ea58f26c05bfe6010899493e48bb6f = $(`<div id="html_03ea58f26c05bfe6010899493e48bb6f" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#F4A261;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-07</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal kayu tradisional</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Abad ke-19</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>20</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.45000, 117.89000</b></td></tr></table></div></div>`)[0];
-                popup_43e12e392e91684a7803658620d4026c.setContent(html_03ea58f26c05bfe6010899493e48bb6f);
+                var html_6824a7e8f8f4afb60f6e9e334780621e = $(`<div id="html_6824a7e8f8f4afb60f6e9e334780621e" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#E63946;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>KAPAL KARAM</span><br><b style='font-size:14px'>Besi Kapal 8</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal karam</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.44952, 117.56132</b></td></tr></table></div></div>`)[0];
+                popup_b7b4340963df5496964f169ff9bc714f.setContent(html_6824a7e8f8f4afb60f6e9e334780621e);
             
         
 
-        marker_3f4ac20f62bbf50020fca1a291c2bd8f.bindPopup(popup_43e12e392e91684a7803658620d4026c)
+        marker_be1b2d792e252633ddcda8cc51dc5e07.bindPopup(popup_b7b4340963df5496964f169ff9bc714f)
         ;
 
         
     
     
-            marker_3f4ac20f62bbf50020fca1a291c2bd8f.bindTooltip(
+            marker_be1b2d792e252633ddcda8cc51dc5e07.bindTooltip(
                 `<div>
-                     Situs KK-07
+                     Besi Kapal 8
                  </div>`,
                 {
   "sticky": true,
@@ -629,53 +488,53 @@
             );
         
     
-                marker_3f4ac20f62bbf50020fca1a291c2bd8f.setIcon(div_icon_fe8c872e6b5d10b29e796225e9df1758);
+                marker_be1b2d792e252633ddcda8cc51dc5e07.setIcon(div_icon_5f3ab76b64747bd59e758378c03e37ad);
             
     
-            feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd.addTo(map_e797b559da28a629012fae88015bd43c);
+            feature_group_a10295db4623dccc1e7d5dfc8548a644.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var feature_group_cfb4a57e21e8e629d2a4a313313a9bae = L.featureGroup(
+            var feature_group_d7ab69caf21e8588c817fb7cf95a2c8d = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_a961777761a63529229eb30f1a5e2fcb = L.marker(
-                [-8.54, 117.93],
+            var marker_0bd6a6201b5ebb194437ba9046e8ca79 = L.marker(
+                [-8.446317, 117.559773],
                 {
 }
-            ).addTo(feature_group_cfb4a57e21e8e629d2a4a313313a9bae);
+            ).addTo(feature_group_d7ab69caf21e8588c817fb7cf95a2c8d);
         
     
-            var div_icon_cd6fb5f21ba2965a33ba4e700dda8a2d = L.divIcon({
-  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#9B5DE5;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:15px\u0027\u003e\u2693\u003c/div\u003e",
+            var div_icon_94265886486c3a73a1359abc9c06ae54 = L.divIcon({
+  "html": "\n              \u003cdiv style=\u0027width:28px;height:28px;border-radius:50%;background:#90BE6D;border:2px solid white;\n                box-shadow:0 0 8px rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;font-size:14px;color:white\u0027\u003e\u25ce\u003c/div\u003e",
   "iconSize": [30, 30],
   "iconAnchor": [15, 15],
   "className": "empty",
 });
         
     
-        var popup_8b4b9b29f7ac7eb3c778e9eae84924e0 = L.popup({
+        var popup_ad4fdbbaef8908197006eace7c970ee6 = L.popup({
   "maxWidth": 320,
 });
 
         
             
-                var html_cb964b545fca4d267c79efd1e3567261 = $(`<div id="html_cb964b545fca4d267c79efd1e3567261" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#9B5DE5;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SITUS KAPAL KARAM</span><br><b style='font-size:14px'>Situs KK-04</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Kapal perang</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Periode</td><td><b>Perang Dunia II</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kedalaman M</td><td><b>40</b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b>Contoh</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.54000, 117.93000</b></td></tr></table></div></div>`)[0];
-                popup_8b4b9b29f7ac7eb3c778e9eae84924e0.setContent(html_cb964b545fca4d267c79efd1e3567261);
+                var html_4700a567fd480950d61f1b517af609e9 = $(`<div id="html_4700a567fd480950d61f1b517af609e9" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;font-size:12px;min-width:220px'>         <div style='background:#90BE6D;color:white;padding:6px 8px;border-radius:4px 4px 0 0'>         <span style='font-size:10px;opacity:.85'>SUMUR</span><br><b style='font-size:14px'>Sumur Jepang Dusun Prajak</b></div>         <table style='margin-top:6px'><tr><td style='color:#666;padding:2px 8px 2px 0'>Keterangan</td><td><b></b></td></tr><tr><td style='color:#666;padding:2px 8px 2px 0'>Kategori</td><td><b>Sumur</b></td></tr>         <tr><td style='color:#666'>Koordinat</td><td><b>-8.44632, 117.55977</b></td></tr></table></div></div>`)[0];
+                popup_ad4fdbbaef8908197006eace7c970ee6.setContent(html_4700a567fd480950d61f1b517af609e9);
             
         
 
-        marker_a961777761a63529229eb30f1a5e2fcb.bindPopup(popup_8b4b9b29f7ac7eb3c778e9eae84924e0)
+        marker_0bd6a6201b5ebb194437ba9046e8ca79.bindPopup(popup_ad4fdbbaef8908197006eace7c970ee6)
         ;
 
         
     
     
-            marker_a961777761a63529229eb30f1a5e2fcb.bindTooltip(
+            marker_0bd6a6201b5ebb194437ba9046e8ca79.bindTooltip(
                 `<div>
-                     Situs KK-04
+                     Sumur Jepang Dusun Prajak
                  </div>`,
                 {
   "sticky": true,
@@ -683,14 +542,14 @@
             );
         
     
-                marker_a961777761a63529229eb30f1a5e2fcb.setIcon(div_icon_cd6fb5f21ba2965a33ba4e700dda8a2d);
+                marker_0bd6a6201b5ebb194437ba9046e8ca79.setIcon(div_icon_94265886486c3a73a1359abc9c06ae54);
             
     
-            feature_group_cfb4a57e21e8e629d2a4a313313a9bae.addTo(map_e797b559da28a629012fae88015bd43c);
+            feature_group_d7ab69caf21e8588c817fb7cf95a2c8d.addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var heat_map_bbbd99d5134c0e853efebb8efb61d874 = L.heatLayer(
-                [[-8.33, 117.64], [-8.405, 117.76], [-8.47, 117.84], [-8.54, 117.93], [-8.395, 117.99], [-8.5, 118.08], [-8.45, 117.89]],
+            var heat_map_2c04cf669712b498e815414c18e945c2 = L.heatLayer(
+                [[-8.408022, 117.449773], [-8.449516, 117.561318], [-8.415798, 117.47505], [-8.415751, 117.474976], [-8.442068, 117.565136], [-8.446317, 117.559773], [-8.450917, 117.560988]],
                 {
   "minOpacity": 0.5,
   "maxZoom": 18,
@@ -707,15 +566,15 @@
   "titleCancel": "Exit Full Screen",
   "forceSeparateButton": false,
 }
-            ).addTo(map_e797b559da28a629012fae88015bd43c);
+            ).addTo(map_bb91027b666641d5bdb6b70148b19b30);
         
     
-            var tile_layer_8a29ed6fbb14e8e503a0e8db95c1a1fe = L.tileLayer(
+            var tile_layer_f835e62eeb48c6859a0687950241cc3a = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {"attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community", "detect_retina": false, "max_native_zoom": 18, "max_zoom": 18, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
             );
-            var mini_map_8febc2bd304c1d7c67bdf4e60394cbdb = new L.Control.MiniMap(
-                tile_layer_8a29ed6fbb14e8e503a0e8db95c1a1fe,
+            var mini_map_c18b8b00aec7bfbf194a41e9f05baf20 = new L.Control.MiniMap(
+                tile_layer_f835e62eeb48c6859a0687950241cc3a,
                 {
   "position": "bottomright",
   "width": 150,
@@ -730,10 +589,10 @@
   "minimized": false,
 }
             );
-            map_e797b559da28a629012fae88015bd43c.addControl(mini_map_8febc2bd304c1d7c67bdf4e60394cbdb);
+            map_bb91027b666641d5bdb6b70148b19b30.addControl(mini_map_c18b8b00aec7bfbf194a41e9f05baf20);
         
     
-            var measure_control_2a628136ccf80cbfd9ae3a168efd04b4 = new L.Control.Measure(
+            var measure_control_b339f244ca9533d9a17d44efff0ad65c = new L.Control.Measure(
                 {
   "position": "topleft",
   "primaryLengthUnit": "kilometers",
@@ -741,7 +600,7 @@
   "primaryAreaUnit": "sqmeters",
   "secondaryAreaUnit": "acres",
 });
-            map_e797b559da28a629012fae88015bd43c.addControl(measure_control_2a628136ccf80cbfd9ae3a168efd04b4);
+            map_bb91027b666641d5bdb6b70148b19b30.addControl(measure_control_b339f244ca9533d9a17d44efff0ad65c);
 
             // Workaround for using this plugin with Leaflet>=1.8.0
             // https://github.com/ljagis/leaflet-measure/issues/171
@@ -760,7 +619,7 @@
 
         
     
-            var mouse_position_c9b504dcc66af301c7f8602bd0fa4d37 = new L.Control.MousePosition(
+            var mouse_position_15d40cdd116486ca6fa04203adabfb54 = new L.Control.MousePosition(
                 {
   "position": "bottomleft",
   "separator": " | ",
@@ -770,44 +629,43 @@
   "prefix": "Koordinat:",
 }
             );
-            mouse_position_c9b504dcc66af301c7f8602bd0fa4d37.options["latFormatter"] =
+            mouse_position_15d40cdd116486ca6fa04203adabfb54.options["latFormatter"] =
                 undefined;
-            mouse_position_c9b504dcc66af301c7f8602bd0fa4d37.options["lngFormatter"] =
+            mouse_position_15d40cdd116486ca6fa04203adabfb54.options["lngFormatter"] =
                 undefined;
-            map_e797b559da28a629012fae88015bd43c.addControl(mouse_position_c9b504dcc66af301c7f8602bd0fa4d37);
+            map_bb91027b666641d5bdb6b70148b19b30.addControl(mouse_position_15d40cdd116486ca6fa04203adabfb54);
         
     
-            var layer_control_d4143a09dfc248039acd4811ba27443f_layers = {
+            var layer_control_bc91024f1993d2ca3ffdeac927b8c288_layers = {
                 base_layers : {
-                    "\ud83d\udef0\ufe0f Citra Satelit (Esri)" : tile_layer_805cb2b82824eb4fd947a58b06955989,
-                    "\ud83d\udef0\ufe0f Satelit + Label (Google)" : tile_layer_6878f9deee51b11b5c61976c8a42355a,
-                    "\ud83c\udf0a Batimetri (Esri Ocean)" : tile_layer_07c5fc6b24e0d201d9a0929f7cfa4933,
-                    "\ud83d\uddfa\ufe0f OpenStreetMap" : tile_layer_8563a915fffb8ff53b3f061b930e52ce,
+                    "\ud83d\udef0\ufe0f Citra Satelit (Esri)" : tile_layer_fc2263a2d30f9de71e6346b8686aef94,
+                    "\ud83d\udef0\ufe0f Satelit + Label (Google)" : tile_layer_3a1b8722a13d92e30619e84f21af46fc,
+                    "\ud83c\udf0a Batimetri (Esri Ocean)" : tile_layer_1e7889b8869071ea902ec6f374220068,
+                    "\ud83d\uddfa\ufe0f OpenStreetMap" : tile_layer_561921c441d60761b78648e1558f3e98,
                 },
                 overlays :  {
-                    "Label tempat" : tile_layer_287118e2224604a9335e218467d2c7e6,
-                    "\u2693 Teluk pesisir" : feature_group_bbbd32d67a1b1e29b9577e24f142a050,
-                    "\u003cspan style=\u0027color:#ADB5BD\u0027\u003e\u25cf\u003c/span\u003e Belum teridentifikasi (1)" : feature_group_007fa72aa259528ded11f09e9d58e3d7,
-                    "\u003cspan style=\u0027color:#E63946\u0027\u003e\u25cf\u003c/span\u003e Kapal besi/baja (2)" : feature_group_242f1a171a5901d224736cf74acdf3b0,
-                    "\u003cspan style=\u0027color:#F4A261\u0027\u003e\u25cf\u003c/span\u003e Kapal kayu tradisional (3)" : feature_group_0fd3f4c55c71b8e4dbf9dd719de9eebd,
-                    "\u003cspan style=\u0027color:#9B5DE5\u0027\u003e\u25cf\u003c/span\u003e Kapal perang (1)" : feature_group_cfb4a57e21e8e629d2a4a313313a9bae,
-                    "\ud83d\udd25 Kepadatan situs" : heat_map_bbbd99d5134c0e853efebb8efb61d874,
+                    "Label tempat" : tile_layer_e3d5b8fef17ed698d15efc16b6b613e9,
+                    "\u003cspan style=\u0027color:#00BBF9\u0027\u003e\u25cf\u003c/span\u003e Dermaga (1)" : feature_group_9cac4a99b5969e29faa8210196633b8f,
+                    "\u003cspan style=\u0027color:#F4A261\u0027\u003e\u25cf\u003c/span\u003e Gua / lubang Jepang (3)" : feature_group_046c6611a2390e037de1b533f5177a05,
+                    "\u003cspan style=\u0027color:#E63946\u0027\u003e\u25cf\u003c/span\u003e Kapal karam (2)" : feature_group_a10295db4623dccc1e7d5dfc8548a644,
+                    "\u003cspan style=\u0027color:#90BE6D\u0027\u003e\u25cf\u003c/span\u003e Sumur (1)" : feature_group_d7ab69caf21e8588c817fb7cf95a2c8d,
+                    "\ud83d\udd25 Kepadatan situs" : heat_map_2c04cf669712b498e815414c18e945c2,
                 },
             };
-            let layer_control_d4143a09dfc248039acd4811ba27443f = L.control.layers(
-                layer_control_d4143a09dfc248039acd4811ba27443f_layers.base_layers,
-                layer_control_d4143a09dfc248039acd4811ba27443f_layers.overlays,
+            let layer_control_bc91024f1993d2ca3ffdeac927b8c288 = L.control.layers(
+                layer_control_bc91024f1993d2ca3ffdeac927b8c288_layers.base_layers,
+                layer_control_bc91024f1993d2ca3ffdeac927b8c288_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_e797b559da28a629012fae88015bd43c);
+            ).addTo(map_bb91027b666641d5bdb6b70148b19b30);
 
         
     
-            map_e797b559da28a629012fae88015bd43c.fitBounds(
-                [[-8.7, 117.56], [-8.25, 118.25]],
+            map_bb91027b666641d5bdb6b70148b19b30.fitBounds(
+                [[-8.480917, 117.41977299999999], [-8.378022000000001, 117.595136]],
                 {}
             );
         
